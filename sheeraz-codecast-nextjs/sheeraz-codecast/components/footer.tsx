@@ -1,0 +1,9 @@
+import Link from "next/link";
+import { ArrowUpRight, Github, Linkedin, Mail } from "lucide-react";
+export default function Footer(){return <footer className="border-t border-white/10 bg-[#070914]">
+ <div className="container grid gap-10 py-14 md:grid-cols-[1.4fr_1fr_1fr]">
+  <div><Link href="/" className="text-xl font-bold">Sheeraz&apos;s <span className="text-violet-300">CodeCast</span></Link><p className="muted mt-4 max-w-sm text-sm leading-7">Thoughtful digital experiences, carefully engineered. Turning ambitious ideas into useful products.</p><div className="mt-5 flex gap-3"><a aria-label="Email" className="glass rounded-full p-3" href="mailto:sheeraz.codecast@gmail.com"><Mail size={16}/></a><a aria-label="LinkedIn" className="glass rounded-full p-3" href="https://www.linkedin.com/" target="_blank" rel="noreferrer"><Linkedin size={16}/></a><a aria-label="GitHub" className="glass rounded-full p-3" href="https://github.com/SMSheeraz" target="_blank" rel="noreferrer"><Github size={16}/></a></div></div>
+  <div><p className="mb-4 text-sm font-bold">Explore</p><div className="flex flex-col gap-3 text-sm muted"><Link href="/about">About</Link><Link href="/services">Services</Link><Link href="/projects">Projects</Link><Link href="/contact">Contact</Link></div></div>
+  <div><p className="mb-4 text-sm font-bold">Have a project in mind?</p><p className="muted text-sm leading-6">Let&apos;s talk about what you want to build.</p><a className="mt-4 inline-flex items-center gap-2 text-sm font-bold text-cyan-200" href="mailto:sheeraz.codecast@gmail.com">sheeraz.codecast@gmail.com <ArrowUpRight size={15}/></a></div>
+ </div><div className="border-t border-white/10 py-5"><div className="container flex flex-col justify-between gap-2 text-xs text-slate-500 sm:flex-row"><span>© {new Date().getFullYear()} Sheeraz&apos;s CodeCast. All rights reserved.</span><span>Designed & built with purpose by Sheeraz Mughal.</span></div></div>
+</footer>}

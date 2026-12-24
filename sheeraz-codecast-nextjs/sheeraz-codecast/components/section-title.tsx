@@ -1,0 +1,1 @@
+export default function SectionTitle({eyebrow,title,description}:{eyebrow:string;title:string;description?:string}){return <div className="mb-12 max-w-2xl"><span className="eyebrow">{eyebrow}</span><h2 className="display mt-5 text-4xl font-semibold leading-tight md:text-5xl">{title}</h2>{description&&<p className="muted mt-5 max-w-xl leading-7">{description}</p>}</div>}
